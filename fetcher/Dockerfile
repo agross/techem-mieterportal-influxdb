@@ -1,4 +1,4 @@
-FROM ruby:4.0.10-alpine
+FROM ruby:4.1.0-alpine
 
 ENV LANG=C.UTF-8
 
